@@ -9,7 +9,7 @@ A fully functional Tic-Tac-Toe game built with **C#** and **Windows Forms**, fea
 - **Custom UI Effects:** Dynamic color switching for winning buttons and custom dark-themed aesthetics.
 - **Reset Logic:** Full game reset capability including button tags, text, and game counters.
 
----
-![Uploading Screenshot (352).png…]()
-![Uploading Screenshot (353).png…]()
-![Uploading Screenshot (354).png…]()
+---<img width="1680" height="1050" alt="Screenshot (352)" src="https://github.com/user-attachments/assets/e71bf412-47ea-4922-b1c7-7224ade84357" />
+<img width="1680" height="1050" alt="Screenshot (353)" src="https://github.com/user-attachments/assets/f863fc8a-84ed-45a6-a6ef-fe3180852236" />
+<img width="1680" height="1050" alt="Screenshot (354)" src="https://github.com/user-attachments/assets/7c14cb65-ffbe-4c8e-9f4a-1f307eabea5d" />
+
